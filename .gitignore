@@ -1,0 +1,16 @@
+# Kredensial database (salin dari config/database.example.php)
+config/database.php
+
+# File unggahan pengguna (foto wajah, profil, template, kop)
+uploads/*/*
+!uploads/*/.gitkeep
+
+# APK besar: unggah lewat GitHub Releases
+unduh/*.apk
+
+# Lain-lain
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADMISTRA Panel</title>
+  <meta name="theme-color" content="#1A5CF5">
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../assets/img/logo-admistra-192.png">
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <div class="memuat" style="min-height:100vh">Memuat ADMISTRA…</div>
+  <noscript>Panel ADMISTRA membutuhkan JavaScript.</noscript>
+  <script src="inti.js"></script>
+  <script src="app.js"></script>
+  <script src="halaman.js"></script>
+  <script src="pusat.js"></script>
+  <script src="nfc.js"></script>
+  <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js', { scope: '../' }).catch(() => {});</script>
+</body>
+</html>

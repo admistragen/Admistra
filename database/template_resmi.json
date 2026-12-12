@@ -1,0 +1,538 @@
+[
+ {
+  "kode_singkat": "SKD",
+  "urutan": 1,
+  "jenis_surat": "Surat Keterangan Domisili",
+  "nama_template": "Keterangan tempat tinggal warga",
+  "kode_klasifikasi": "400.12.2.1",
+  "isian": [
+   {
+    "kode": "lama_tinggal",
+    "label": "Sudah berapa lama tinggal di alamat ini?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Sejak lahir",
+     "Lebih dari 5 tahun",
+     "1 sampai 5 tahun",
+     "Kurang dari 1 tahun"
+    ],
+    "lainnya": false,
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "keperluan",
+    "label": "Surat ini untuk keperluan apa?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Melamar pekerjaan",
+     "Pendaftaran sekolah atau kuliah",
+     "Persyaratan beasiswa",
+     "Pembukaan rekening bank",
+     "Pengurusan BPJS Kesehatan"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   }
+  ],
+  "isi": "{{kop_surat}}<div style=\"text-align:center;margin:4px 0 14px;line-height:1.35\"><b><u style=\"font-size:13pt;letter-spacing:.4px\">SURAT KETERANGAN DOMISILI</u></b><br>Nomor : {{nomor_surat}}</div><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Yang bertanda tangan di bawah ini, {{jabatan_kepala}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}, dengan ini menerangkan dengan sebenarnya bahwa:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{nama}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">NIK</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nik}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Tempat, tanggal lahir</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{tempat_lahir}}, {{tanggal_lahir}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Jenis kelamin</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{jenis_kelamin}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Agama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{agama}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Status perkawinan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{status_perkawinan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Pekerjaan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{pekerjaan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Kewarganegaraan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{kewarganegaraan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Alamat</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{alamat}} RT/RW {{rt_rw}}, {{nama_desa}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}</td></tr></tbody></table><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Orang tersebut di atas adalah benar penduduk {{nama_desa}} dan berdomisili (bertempat tinggal) di alamat tersebut di atas, dengan lama tinggal <b>{{lama_tinggal}}</b>.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Surat keterangan ini diberikan untuk keperluan <b>{{keperluan}}</b>.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Demikian surat keterangan ini dibuat dengan sebenarnya untuk dapat dipergunakan sebagaimana mestinya.</p>{{blok_ttd}}"
+ },
+ {
+  "kode_singkat": "SKU",
+  "urutan": 2,
+  "jenis_surat": "Surat Keterangan Usaha",
+  "nama_template": "Keterangan memiliki usaha (UMKM)",
+  "kode_klasifikasi": "500.3",
+  "isian": [
+   {
+    "kode": "nama_usaha",
+    "label": "Apa nama usaha Anda?",
+    "jenis": "teks",
+    "wajib": true,
+    "bantuan": "Contoh: Warung Bu Sri, Toko Tani Makmur"
+   },
+   {
+    "kode": "bidang_usaha",
+    "label": "Usaha di bidang apa?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Warung atau toko kelontong",
+     "Pertanian",
+     "Peternakan",
+     "Perikanan",
+     "Makanan dan minuman",
+     "Kerajinan",
+     "Jasa",
+     "Perdagangan hasil bumi"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "lokasi_usaha",
+    "label": "Di mana tempat usahanya?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Di rumah sendiri (alamat yang sama)",
+     "Di pasar",
+     "Di kios atau ruko",
+     "Berkeliling"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "lama_usaha",
+    "label": "Sudah berapa lama usaha berjalan?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Kurang dari 1 tahun",
+     "1 sampai 3 tahun",
+     "3 sampai 5 tahun",
+     "Lebih dari 5 tahun"
+    ],
+    "lainnya": false,
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "keperluan",
+    "label": "Surat ini untuk keperluan apa?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Pengajuan Kredit Usaha Rakyat (KUR)",
+     "Pinjaman bank atau koperasi",
+     "Pengurusan NIB atau izin usaha",
+     "Pengajuan bantuan modal UMKM"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   }
+  ],
+  "isi": "{{kop_surat}}<div style=\"text-align:center;margin:4px 0 14px;line-height:1.35\"><b><u style=\"font-size:13pt;letter-spacing:.4px\">SURAT KETERANGAN USAHA</u></b><br>Nomor : {{nomor_surat}}</div><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Yang bertanda tangan di bawah ini, {{jabatan_kepala}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}, dengan ini menerangkan dengan sebenarnya bahwa:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{nama}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">NIK</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nik}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Tempat, tanggal lahir</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{tempat_lahir}}, {{tanggal_lahir}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Jenis kelamin</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{jenis_kelamin}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Pekerjaan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{pekerjaan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Alamat</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{alamat}} RT/RW {{rt_rw}}, {{nama_desa}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}</td></tr></tbody></table><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Orang tersebut di atas adalah benar penduduk {{nama_desa}} dan sampai saat ini benar memiliki serta menjalankan usaha dengan keterangan sebagai berikut:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama usaha</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{nama_usaha}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Bidang usaha</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{bidang_usaha}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Tempat usaha</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{lokasi_usaha}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Lama usaha berjalan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{lama_usaha}}</td></tr></tbody></table><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Surat keterangan ini diberikan untuk keperluan <b>{{keperluan}}</b>.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Demikian surat keterangan ini dibuat dengan sebenarnya untuk dapat dipergunakan sebagaimana mestinya.</p>{{blok_ttd}}"
+ },
+ {
+  "kode_singkat": "SKTM",
+  "urutan": 3,
+  "jenis_surat": "Surat Keterangan Tidak Mampu",
+  "nama_template": "Keterangan keluarga kurang mampu",
+  "kode_klasifikasi": "400.9",
+  "isian": [
+   {
+    "kode": "keperluan",
+    "label": "Surat ini untuk keperluan apa?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Keringanan biaya pendidikan atau beasiswa",
+     "Pengobatan atau BPJS Kesehatan PBI",
+     "Keringanan biaya rumah sakit",
+     "Pengajuan bantuan sosial"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   }
+  ],
+  "isi": "{{kop_surat}}<div style=\"text-align:center;margin:4px 0 14px;line-height:1.35\"><b><u style=\"font-size:13pt;letter-spacing:.4px\">SURAT KETERANGAN TIDAK MAMPU</u></b><br>Nomor : {{nomor_surat}}</div><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Yang bertanda tangan di bawah ini, {{jabatan_kepala}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}, dengan ini menerangkan dengan sebenarnya bahwa:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{nama}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">NIK</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nik}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Tempat, tanggal lahir</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{tempat_lahir}}, {{tanggal_lahir}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Jenis kelamin</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{jenis_kelamin}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Agama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{agama}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Status perkawinan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{status_perkawinan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Pekerjaan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{pekerjaan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Kewarganegaraan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{kewarganegaraan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Alamat</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{alamat}} RT/RW {{rt_rw}}, {{nama_desa}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}</td></tr></tbody></table><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Orang tersebut di atas adalah benar penduduk {{nama_desa}} dan berdasarkan data serta pengetahuan kami, yang bersangkutan termasuk keluarga <b>kurang mampu (tidak mampu) secara ekonomi</b>.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Surat keterangan ini diberikan untuk keperluan <b>{{keperluan}}</b> dan tidak dapat dipergunakan untuk keperluan lain.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Demikian surat keterangan ini dibuat dengan sebenarnya untuk dapat dipergunakan sebagaimana mestinya.</p>{{blok_ttd}}"
+ },
+ {
+  "kode_singkat": "SPSKCK",
+  "urutan": 4,
+  "jenis_surat": "Surat Pengantar SKCK",
+  "nama_template": "Pengantar Surat Keterangan Catatan Kepolisian",
+  "kode_klasifikasi": "300",
+  "isian": [
+   {
+    "kode": "keperluan",
+    "label": "SKCK ini untuk keperluan apa?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Melamar pekerjaan",
+     "Pendaftaran CPNS atau PPPK",
+     "Pendaftaran TNI atau Polri",
+     "Melanjutkan pendidikan",
+     "Persyaratan beasiswa"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   }
+  ],
+  "isi": "{{kop_surat}}<div style=\"text-align:center;margin:4px 0 14px;line-height:1.35\"><b><u style=\"font-size:13pt;letter-spacing:.4px\">SURAT PENGANTAR</u></b><br><span style=\"font-size:11pt\">Permohonan Surat Keterangan Catatan Kepolisian (SKCK)</span><br>Nomor : {{nomor_surat}}</div><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Yang bertanda tangan di bawah ini, {{jabatan_kepala}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}, dengan ini menerangkan dengan sebenarnya bahwa:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{nama}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">NIK</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nik}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Tempat, tanggal lahir</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{tempat_lahir}}, {{tanggal_lahir}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Jenis kelamin</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{jenis_kelamin}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Agama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{agama}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Status perkawinan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{status_perkawinan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Pekerjaan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{pekerjaan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Kewarganegaraan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{kewarganegaraan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Alamat</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{alamat}} RT/RW {{rt_rw}}, {{nama_desa}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}</td></tr></tbody></table><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Orang tersebut di atas adalah benar penduduk {{nama_desa}}. Sepanjang pengetahuan kami, yang bersangkutan berkelakuan baik dan tidak sedang tersangkut perkara pidana.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Surat pengantar ini diberikan sebagai persyaratan permohonan Surat Keterangan Catatan Kepolisian (SKCK) untuk keperluan <b>{{keperluan}}</b>.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Demikian surat pengantar ini dibuat untuk dapat dipergunakan sebagaimana mestinya. Atas perhatian dan kerja samanya diucapkan terima kasih.</p>{{blok_ttd}}"
+ },
+ {
+  "kode_singkat": "SKBM",
+  "urutan": 5,
+  "jenis_surat": "Surat Keterangan Belum Menikah",
+  "nama_template": "Keterangan belum pernah menikah",
+  "kode_klasifikasi": "400.12.3.2",
+  "isian": [
+   {
+    "kode": "keperluan",
+    "label": "Surat ini untuk keperluan apa?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Melamar pekerjaan",
+     "Pendaftaran TNI atau Polri",
+     "Pendaftaran CPNS atau PPPK",
+     "Persyaratan beasiswa",
+     "Persyaratan pernikahan"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   }
+  ],
+  "isi": "{{kop_surat}}<div style=\"text-align:center;margin:4px 0 14px;line-height:1.35\"><b><u style=\"font-size:13pt;letter-spacing:.4px\">SURAT KETERANGAN BELUM MENIKAH</u></b><br>Nomor : {{nomor_surat}}</div><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Yang bertanda tangan di bawah ini, {{jabatan_kepala}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}, dengan ini menerangkan dengan sebenarnya bahwa:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{nama}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">NIK</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nik}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Tempat, tanggal lahir</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{tempat_lahir}}, {{tanggal_lahir}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Jenis kelamin</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{jenis_kelamin}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Agama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{agama}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Status perkawinan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{status_perkawinan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Pekerjaan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{pekerjaan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Kewarganegaraan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{kewarganegaraan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Alamat</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{alamat}} RT/RW {{rt_rw}}, {{nama_desa}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}</td></tr></tbody></table><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Orang tersebut di atas adalah benar penduduk {{nama_desa}} dan berdasarkan data kependudukan serta pengetahuan kami, sampai dengan diterbitkannya surat ini yang bersangkutan <b>belum pernah menikah</b>.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Surat keterangan ini diberikan untuk keperluan <b>{{keperluan}}</b>.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Demikian surat keterangan ini dibuat dengan sebenarnya untuk dapat dipergunakan sebagaimana mestinya.</p>{{blok_ttd_dua}}"
+ },
+ {
+  "kode_singkat": "SPADM",
+  "urutan": 6,
+  "jenis_surat": "Surat Pengantar KTP dan KK",
+  "nama_template": "Pengantar administrasi kependudukan",
+  "kode_klasifikasi": "400.12.2.1",
+  "isian": [
+   {
+    "kode": "keperluan",
+    "label": "Mau mengurus apa?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Pembuatan KTP-el baru",
+     "Penggantian KTP-el rusak atau hilang",
+     "Perubahan data Kartu Keluarga",
+     "Pembuatan Kartu Keluarga baru",
+     "Penambahan anggota keluarga di KK",
+     "Pengurusan akta kelahiran"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   }
+  ],
+  "isi": "{{kop_surat}}<div style=\"text-align:center;margin:4px 0 14px;line-height:1.35\"><b><u style=\"font-size:13pt;letter-spacing:.4px\">SURAT PENGANTAR</u></b><br><span style=\"font-size:11pt\">Administrasi Kependudukan</span><br>Nomor : {{nomor_surat}}</div><p style=\"text-align:justify;margin:0 0 8px\">Kepada Yth. Kepala Dinas Kependudukan dan Pencatatan Sipil Kabupaten {{kabupaten}} melalui Camat {{kecamatan}}, di tempat.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Yang bertanda tangan di bawah ini, {{jabatan_kepala}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}, dengan ini menerangkan dengan sebenarnya bahwa:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{nama}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">NIK</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nik}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Tempat, tanggal lahir</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{tempat_lahir}}, {{tanggal_lahir}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Jenis kelamin</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{jenis_kelamin}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nomor KK</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{no_kk}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Agama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{agama}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Status perkawinan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{status_perkawinan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Pekerjaan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{pekerjaan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Kewarganegaraan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{kewarganegaraan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Alamat</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{alamat}} RT/RW {{rt_rw}}, {{nama_desa}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}</td></tr></tbody></table><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Orang tersebut di atas adalah benar penduduk {{nama_desa}} dan bermaksud mengurus <b>{{keperluan}}</b>. Mohon kiranya yang bersangkutan dapat dilayani sesuai ketentuan yang berlaku.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Demikian surat pengantar ini dibuat untuk dapat dipergunakan sebagaimana mestinya. Atas perhatian dan kerja samanya diucapkan terima kasih.</p>{{blok_ttd}}"
+ },
+ {
+  "kode_singkat": "SKL",
+  "urutan": 7,
+  "jenis_surat": "Surat Keterangan Kelahiran",
+  "nama_template": "Keterangan kelahiran anak (untuk akta)",
+  "kode_klasifikasi": "400.12.3.1",
+  "isian": [
+   {
+    "kode": "nama_bayi",
+    "label": "Siapa nama anak yang lahir?",
+    "jenis": "teks",
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "jk_bayi",
+    "label": "Jenis kelamin anak",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Laki-laki",
+     "Perempuan"
+    ],
+    "lainnya": false,
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "tanggal_lahir_bayi",
+    "label": "Tanggal lahir anak",
+    "jenis": "tanggal",
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "tempat_lahir_bayi",
+    "label": "Anak lahir di mana?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Rumah sakit",
+     "Puskesmas",
+     "Bidan atau klinik",
+     "Rumah"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "anak_ke",
+    "label": "Anak keberapa?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "1 (satu)",
+     "2 (dua)",
+     "3 (tiga)",
+     "4 (empat)",
+     "5 (lima)"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "nama_ayah",
+    "label": "Nama ayah kandung",
+    "jenis": "teks",
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "nama_ibu",
+    "label": "Nama ibu kandung",
+    "jenis": "teks",
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "hubungan_pelapor",
+    "label": "Anda (pelapor) siapanya anak?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Ayah",
+     "Ibu",
+     "Kakek atau nenek",
+     "Saudara"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   }
+  ],
+  "isi": "{{kop_surat}}<div style=\"text-align:center;margin:4px 0 14px;line-height:1.35\"><b><u style=\"font-size:13pt;letter-spacing:.4px\">SURAT KETERANGAN KELAHIRAN</u></b><br>Nomor : {{nomor_surat}}</div><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Yang bertanda tangan di bawah ini, {{jabatan_kepala}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}, dengan ini menerangkan dengan sebenarnya bahwa:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama anak</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{nama_bayi}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Jenis kelamin</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{jk_bayi}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Tanggal lahir</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{tanggal_lahir_bayi}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Tempat dilahirkan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{tempat_lahir_bayi}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Anak ke</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{anak_ke}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama ayah</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nama_ayah}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama ibu</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nama_ibu}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Alamat orang tua</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{alamat}} RT/RW {{rt_rw}}, {{nama_desa}}, Kecamatan {{kecamatan}}</td></tr></tbody></table><p style=\"text-align:justify;margin:0 0 8px\">adalah benar telah lahir di wilayah {{nama_desa}}. Keterangan ini dibuat berdasarkan laporan dari:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama pelapor</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{nama}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">NIK</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nik}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Hubungan dengan anak</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{hubungan_pelapor}}</td></tr></tbody></table><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Surat keterangan ini dipergunakan sebagai persyaratan pengurusan Akta Kelahiran pada Dinas Kependudukan dan Pencatatan Sipil Kabupaten {{kabupaten}}.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Demikian surat keterangan ini dibuat dengan sebenarnya untuk dapat dipergunakan sebagaimana mestinya.</p>{{blok_ttd_pelapor}}"
+ },
+ {
+  "kode_singkat": "SKK",
+  "urutan": 8,
+  "jenis_surat": "Surat Keterangan Kematian",
+  "nama_template": "Keterangan kematian warga (untuk akta)",
+  "kode_klasifikasi": "400.12.3.1",
+  "isian": [
+   {
+    "kode": "nama_almarhum",
+    "label": "Nama warga yang meninggal",
+    "jenis": "teks",
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "nik_almarhum",
+    "label": "NIK almarhum/almarhumah",
+    "jenis": "angka",
+    "wajib": false,
+    "bantuan": "Boleh dilewati bila tidak tahu"
+   },
+   {
+    "kode": "jk_almarhum",
+    "label": "Jenis kelamin almarhum/almarhumah",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Laki-laki",
+     "Perempuan"
+    ],
+    "lainnya": false,
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "umur_almarhum",
+    "label": "Umur saat meninggal (tahun)",
+    "jenis": "angka",
+    "wajib": false,
+    "bantuan": ""
+   },
+   {
+    "kode": "tanggal_meninggal",
+    "label": "Tanggal meninggal",
+    "jenis": "tanggal",
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "tempat_meninggal",
+    "label": "Meninggal di mana?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Rumah",
+     "Rumah sakit",
+     "Puskesmas",
+     "Dalam perjalanan"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "sebab_meninggal",
+    "label": "Sebab meninggal",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Sakit",
+     "Usia lanjut",
+     "Kecelakaan"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "hubungan_pelapor",
+    "label": "Anda (pelapor) siapanya almarhum/almarhumah?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Anak",
+     "Suami atau istri",
+     "Orang tua",
+     "Saudara",
+     "Tetangga"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   }
+  ],
+  "isi": "{{kop_surat}}<div style=\"text-align:center;margin:4px 0 14px;line-height:1.35\"><b><u style=\"font-size:13pt;letter-spacing:.4px\">SURAT KETERANGAN KEMATIAN</u></b><br>Nomor : {{nomor_surat}}</div><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Yang bertanda tangan di bawah ini, {{jabatan_kepala}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}, dengan ini menerangkan dengan sebenarnya bahwa:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{nama_almarhum}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">NIK</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nik_almarhum}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Jenis kelamin</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{jk_almarhum}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Umur</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{umur_almarhum}} tahun</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Alamat terakhir</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nama_desa}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}</td></tr></tbody></table><p style=\"text-align:justify;margin:0 0 8px\">telah meninggal dunia pada:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Tanggal</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{tanggal_meninggal}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Tempat meninggal</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{tempat_meninggal}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Sebab meninggal</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{sebab_meninggal}}</td></tr></tbody></table><p style=\"text-align:justify;margin:0 0 8px\">Keterangan ini dibuat berdasarkan laporan dari:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama pelapor</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{nama}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">NIK</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nik}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Hubungan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{hubungan_pelapor}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Alamat</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{alamat}} RT/RW {{rt_rw}}, {{nama_desa}}</td></tr></tbody></table><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Surat keterangan ini dipergunakan sebagai persyaratan pengurusan Akta Kematian dan perubahan data Kartu Keluarga pada Dinas Kependudukan dan Pencatatan Sipil Kabupaten {{kabupaten}}.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Demikian surat keterangan ini dibuat dengan sebenarnya untuk dapat dipergunakan sebagaimana mestinya.</p>{{blok_ttd_pelapor}}"
+ },
+ {
+  "kode_singkat": "SKP",
+  "urutan": 9,
+  "jenis_surat": "Surat Keterangan Penghasilan",
+  "nama_template": "Keterangan penghasilan orang tua/warga",
+  "kode_klasifikasi": "400.9",
+  "isian": [
+   {
+    "kode": "penghasilan",
+    "label": "Berapa penghasilan rata-rata per bulan?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Kurang dari Rp1.000.000",
+     "Rp1.000.000 sampai Rp2.000.000",
+     "Rp2.000.000 sampai Rp3.000.000",
+     "Rp3.000.000 sampai Rp5.000.000",
+     "Lebih dari Rp5.000.000"
+    ],
+    "lainnya": false,
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "keperluan",
+    "label": "Surat ini untuk keperluan apa?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Persyaratan beasiswa",
+     "Keringanan uang kuliah (UKT)",
+     "Pendaftaran sekolah",
+     "Pengajuan bantuan"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   }
+  ],
+  "isi": "{{kop_surat}}<div style=\"text-align:center;margin:4px 0 14px;line-height:1.35\"><b><u style=\"font-size:13pt;letter-spacing:.4px\">SURAT KETERANGAN PENGHASILAN</u></b><br>Nomor : {{nomor_surat}}</div><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Yang bertanda tangan di bawah ini, {{jabatan_kepala}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}, dengan ini menerangkan dengan sebenarnya bahwa:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{nama}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">NIK</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nik}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Tempat, tanggal lahir</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{tempat_lahir}}, {{tanggal_lahir}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Jenis kelamin</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{jenis_kelamin}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Agama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{agama}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Status perkawinan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{status_perkawinan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Pekerjaan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{pekerjaan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Kewarganegaraan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{kewarganegaraan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Alamat</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{alamat}} RT/RW {{rt_rw}}, {{nama_desa}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}</td></tr></tbody></table><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Orang tersebut di atas adalah benar penduduk {{nama_desa}} dan berdasarkan keterangan yang bersangkutan, bekerja sebagai <b>{{pekerjaan}}</b> dengan penghasilan rata-rata per bulan <b>{{penghasilan}}</b>.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Surat keterangan ini diberikan untuk keperluan <b>{{keperluan}}</b>.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Demikian surat keterangan ini dibuat dengan sebenarnya untuk dapat dipergunakan sebagaimana mestinya.</p>{{blok_ttd_dua}}"
+ },
+ {
+  "kode_singkat": "SKH",
+  "urutan": 10,
+  "jenis_surat": "Surat Keterangan Kehilangan",
+  "nama_template": "Pengantar laporan kehilangan ke kepolisian",
+  "kode_klasifikasi": "300",
+  "isian": [
+   {
+    "kode": "barang_hilang",
+    "label": "Barang apa yang hilang?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "KTP-el",
+     "Kartu Keluarga",
+     "SIM",
+     "STNK",
+     "BPKB",
+     "Buku tabungan atau kartu ATM",
+     "Ijazah",
+     "Sertifikat tanah"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "keterangan_barang",
+    "label": "Keterangan barang",
+    "jenis": "teks",
+    "wajib": false,
+    "bantuan": "Contoh: nomor kartu, merek, warna. Boleh dilewati."
+   },
+   {
+    "kode": "tanggal_hilang",
+    "label": "Kira-kira hilang pada tanggal",
+    "jenis": "tanggal",
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "lokasi_hilang",
+    "label": "Kira-kira hilang di mana?",
+    "jenis": "teks",
+    "wajib": true,
+    "bantuan": "Contoh: Pasar Adiluwih, perjalanan ke Pringsewu"
+   }
+  ],
+  "isi": "{{kop_surat}}<div style=\"text-align:center;margin:4px 0 14px;line-height:1.35\"><b><u style=\"font-size:13pt;letter-spacing:.4px\">SURAT KETERANGAN KEHILANGAN</u></b><br>Nomor : {{nomor_surat}}</div><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Yang bertanda tangan di bawah ini, {{jabatan_kepala}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}, dengan ini menerangkan dengan sebenarnya bahwa:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{nama}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">NIK</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nik}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Tempat, tanggal lahir</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{tempat_lahir}}, {{tanggal_lahir}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Jenis kelamin</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{jenis_kelamin}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Agama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{agama}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Status perkawinan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{status_perkawinan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Pekerjaan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{pekerjaan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Kewarganegaraan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{kewarganegaraan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Alamat</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{alamat}} RT/RW {{rt_rw}}, {{nama_desa}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}</td></tr></tbody></table><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Orang tersebut di atas adalah benar penduduk {{nama_desa}} dan telah melaporkan kepada kami bahwa yang bersangkutan kehilangan:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Barang yang hilang</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{barang_hilang}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Keterangan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{keterangan_barang}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Perkiraan tanggal</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{tanggal_hilang}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Perkiraan lokasi</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{lokasi_hilang}}</td></tr></tbody></table><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Surat keterangan ini diberikan sebagai pengantar untuk membuat laporan kehilangan di Kepolisian.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Demikian surat keterangan ini dibuat dengan sebenarnya untuk dapat dipergunakan sebagaimana mestinya.</p>{{blok_ttd_dua}}"
+ },
+ {
+  "kode_singkat": "SKPD",
+  "urutan": 11,
+  "jenis_surat": "Surat Keterangan Pindah",
+  "nama_template": "Pengantar pindah penduduk",
+  "kode_klasifikasi": "400.12.2.2",
+  "isian": [
+   {
+    "kode": "alamat_tujuan",
+    "label": "Pindah ke alamat mana?",
+    "jenis": "teks",
+    "wajib": true,
+    "bantuan": "Tulis alamat lengkap: jalan/dusun, desa, kecamatan, kabupaten"
+   },
+   {
+    "kode": "alasan_pindah",
+    "label": "Apa alasan pindah?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "Pekerjaan",
+     "Pendidikan",
+     "Ikut keluarga",
+     "Perumahan",
+     "Kesehatan"
+    ],
+    "lainnya": true,
+    "wajib": true,
+    "bantuan": ""
+   },
+   {
+    "kode": "jumlah_pindah",
+    "label": "Berapa orang yang ikut pindah?",
+    "jenis": "pilihan",
+    "pilihan": [
+     "1 orang",
+     "2 orang",
+     "3 orang",
+     "4 orang",
+     "5 orang atau lebih"
+    ],
+    "lainnya": false,
+    "wajib": true,
+    "bantuan": ""
+   }
+  ],
+  "isi": "{{kop_surat}}<div style=\"text-align:center;margin:4px 0 14px;line-height:1.35\"><b><u style=\"font-size:13pt;letter-spacing:.4px\">SURAT KETERANGAN PINDAH</u></b><br><span style=\"font-size:11pt\">Pengantar Perpindahan Penduduk</span><br>Nomor : {{nomor_surat}}</div><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Yang bertanda tangan di bawah ini, {{jabatan_kepala}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}, dengan ini menerangkan dengan sebenarnya bahwa:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{nama}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">NIK</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{nik}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Tempat, tanggal lahir</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{tempat_lahir}}, {{tanggal_lahir}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Jenis kelamin</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{jenis_kelamin}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Nomor KK</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{no_kk}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Agama</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{agama}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Pekerjaan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{pekerjaan}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Alamat</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{alamat}} RT/RW {{rt_rw}}, {{nama_desa}}, Kecamatan {{kecamatan}}, Kabupaten {{kabupaten}}</td></tr></tbody></table><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Orang tersebut di atas adalah benar penduduk {{nama_desa}} yang bermaksud pindah dengan keterangan:</p><table style=\"margin:2px 0 10px 40px;border-collapse:collapse;border:0\"><tbody><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Alamat tujuan</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\"><b>{{alamat_tujuan}}</b></td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Alasan pindah</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{alasan_pindah}}</td></tr><tr style=\"line-height:1.4\"><td style=\"width:185px;vertical-align:top;padding:1px 4px 1px 0;border:0\">Jumlah yang pindah</td><td style=\"width:12px;vertical-align:top;padding:1px 0;border:0\">:</td><td style=\"vertical-align:top;padding:1px 0;border:0\">{{jumlah_pindah}}</td></tr></tbody></table><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Surat keterangan ini dipergunakan sebagai pengantar pengurusan Surat Keterangan Pindah Warga Negara Indonesia (SKPWNI) pada Dinas Kependudukan dan Pencatatan Sipil Kabupaten {{kabupaten}}.</p><p style=\"text-align:justify;text-indent:40px;margin:0 0 8px\">Demikian surat keterangan ini dibuat dengan sebenarnya untuk dapat dipergunakan sebagaimana mestinya.</p>{{blok_ttd}}"
+ }
+]
